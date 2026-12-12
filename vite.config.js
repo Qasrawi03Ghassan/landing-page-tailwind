@@ -5,5 +5,6 @@ export default defineConfig({
   devtools: {
     apply: "serve",
   },
+
   plugins: [tailwindcss()],
 });

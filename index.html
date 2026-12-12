@@ -5,9 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Custom landing page</title>
     <link rel="stylesheet" href="/src/style.css" />
+    <link rel="icon" href="/favicon.png" />
   </head>
   <body>
-    <h1 class="text-5xl">Welcome</h1>
+    <nav class="relative m-6 mx-auto text-xl">
+      <div class="flex items-center justify-between">
+        <div>
+          <img src="src/assets/logo.webp" class="w-50 ml-2" alt="logo" />
+        </div>
+        <div class="hidden md:flex space-x-8">
+          <a href="#" class="hover:text-orange-400">Products</a>
+          <a href="#" class="hover:text-orange-400">Pricing</a>
+          <a href="#" class="hover:text-orange-400">About Us</a>
+          <a href="#" class="hover:text-orange-400">Careers</a>
+          <a href="#" class="hover:text-orange-400">Community</a>
+        </div>
+        <a
+          href="#"
+          class="hidden md:block text-center m-3 text-white bg-orange-400 p-3 rounded-2xl hover:cursor-pointer hover:text-black hover:bg-orange-300"
+        >
+          Get Started
+        </a>
+      </div>
+    </nav>
+    <footer></footer>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
