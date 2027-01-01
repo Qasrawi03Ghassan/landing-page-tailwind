@@ -26,6 +26,38 @@
         >
           Get Started
         </a>
+        <div
+          class="md:hidden flex mr-8 px-3 py-4 hover:cursor-pointer rounded-full"
+        >
+          <img
+            src="/src/assets/icon-hamburger.svg"
+            alt="burgerMenuOpen"
+            id="openMenu"
+          />
+          <img
+            src="/src/assets/icon-close.svg"
+            alt="burgerMenuClose"
+            id="CloseMenu"
+            class="hidden"
+          />
+        </div>
+        <div
+          id="menu"
+          class="hidden container max-w-1/2 z-10 right-1 top-20 rounded-xl text-center shadow-gray-900 shadow-2xl p-5 m-3 bg-white"
+        >
+          <div class="flex flex-col space-y-4 text-sm font-bold">
+            <a
+              href="#"
+              class="text-center m-3 text-white bg-orange-500 p-3 rounded-2xl hover:cursor-pointer hover:text-black hover:bg-orange-300 active:bg-orange-700 active:text-white"
+              >Get Started</a
+            >
+            <a href="#" class="hover:text-orange-400">Products</a>
+            <a href="#" class="hover:text-orange-400">Pricing</a>
+            <a href="#" class="hover:text-orange-400">About Us</a>
+            <a href="#" class="hover:text-orange-400">Careers</a>
+            <a href="#" class="hover:text-orange-400">Community</a>
+          </div>
+        </div>
       </div>
     </nav>
     <main id="hero">
@@ -249,16 +281,17 @@
       </div>
       <!-- CTA section -->
       <div
+        id="cta"
         class="flex flex-row justify-between space-x-15 w-full bg-orange-600 p-15"
       >
         <h2
-          class="text-white text-left md:text-6xl text-3xl max-w-3/4 font-extrabold"
+          class="text-white text-left md:text-6xl text-3xl max-w-1/2 font-extrabold"
         >
           Simplify how your team works today.
         </h2>
         <a
           href="#"
-          class="text-nowrap text-2xl md:text-3xl text-orange-600 bg-white p-3 rounded-full hover:cursor-pointer hover:text-black hover:bg-orange-300 active:bg-orange-700 active:text-white text-center self-center"
+          class="text-2xl md:text-3xl text-orange-600 bg-white p-3 rounded-full hover:cursor-pointer hover:text-black hover:bg-orange-300 active:bg-orange-700 active:text-white text-center self-center"
         >
           Get Started
         </a>
@@ -270,10 +303,12 @@
         <div class="container flex flex-col">
           <img
             src="src/assets/logo-dark.png"
-            class="hidden lg:flex w-50 md:w-70"
+            class="self-center lg:flex w-40 md:w-70"
             alt="logo-dark"
           />
-          <div class="hidden xl:ml-6 xl:flex xl:flex-row space-x-4 mt-15">
+          <div
+            class="flex flex-row justify-center xl:ml-6 xl:flex xl:flex-row space-x-4 my-5 md:mt-15"
+          >
             <img
               src="/src/assets/icon-facebook.svg"
               class="hover:cursor-pointer"
@@ -296,7 +331,7 @@
             />
             <img
               src="/src/assets/x-logo.webp"
-              class="max-w-3 md:max-w-10 hover:cursor-pointer"
+              class="max-w-5 md:max-w-10 hover:cursor-pointer"
               alt="twitter"
             />
           </div>
