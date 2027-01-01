@@ -252,19 +252,99 @@
         class="flex flex-row justify-between space-x-15 w-full bg-orange-600 p-15"
       >
         <h2
-          class="text-white text-left md:text-5xl text-2xl max-w-2/3 font-extrabold"
+          class="text-white text-left md:text-6xl text-3xl max-w-3/4 font-extrabold"
         >
           Simplify how your team works today.
         </h2>
         <a
           href="#"
-          class="text-2xl md:text-3xl text-orange-600 bg-white p-3 rounded-full hover:cursor-pointer hover:text-black hover:bg-orange-300 active:bg-orange-700 active:text-white text-center self-center"
+          class="text-nowrap text-2xl md:text-3xl text-orange-600 bg-white p-3 rounded-full hover:cursor-pointer hover:text-black hover:bg-orange-300 active:bg-orange-700 active:text-white text-center self-center"
         >
           Get Started
         </a>
       </div>
     </main>
-    <footer></footer>
+    <footer>
+      <div class="md:flex md:flex-row bg-gray-900 px-20 py-10 space-x-5">
+        <!-- Dark logo and links -->
+        <div class="container flex flex-col">
+          <img
+            src="src/assets/logo-dark.png"
+            class="hidden lg:flex w-50 md:w-70"
+            alt="logo-dark"
+          />
+          <div class="hidden xl:ml-6 xl:flex xl:flex-row space-x-4 mt-15">
+            <img
+              src="/src/assets/icon-facebook.svg"
+              class="hover:cursor-pointer"
+              alt="facebook"
+            />
+            <img
+              src="/src/assets/icon-pinterest.svg"
+              class="hover:cursor-pointer"
+              alt="pinterest"
+            />
+            <img
+              src="/src/assets/icon-youtube.svg"
+              class="hover:cursor-pointer"
+              alt="youtube"
+            />
+            <img
+              src="/src/assets/icon-instagram.svg"
+              class="hover:cursor-pointer"
+              alt="instagram"
+            />
+            <img
+              src="/src/assets/x-logo.webp"
+              class="max-w-3 md:max-w-10 hover:cursor-pointer"
+              alt="twitter"
+            />
+          </div>
+        </div>
+        <!-- pages -->
+        <div class="container flex flex-col text-gray-200 text-lg text-center">
+          <ul class="space-y-5">
+            <li class="hover:cursor-pointer hover:text-orange-200">Home</li>
+            <li class="hover:cursor-pointer hover:text-orange-200">Pricing</li>
+            <li class="hover:cursor-pointer hover:text-orange-200">Products</li>
+            <li class="hover:cursor-pointer hover:text-orange-200 text-nowrap">
+              About Us
+            </li>
+          </ul>
+        </div>
+        <div class="container flex flex-col text-gray-200 text-lg text-center">
+          <ul class="space-y-5">
+            <li class="hover:cursor-pointer hover:text-orange-200">Careers</li>
+            <li class="hover:cursor-pointer hover:text-orange-200">
+              Communities
+            </li>
+            <li class="hover:cursor-pointer hover:text-orange-200">
+              Privacy Policy
+            </li>
+          </ul>
+        </div>
+        <!-- Search div -->
+        <div class="container flex flex-col space-y-15 text-center pt-10">
+          <div class="flex flex-row space-x-3">
+            <input
+              id="inText"
+              type="text"
+              placeholder="Updates in your inbox"
+              class="bg-white rounded-full p-2 text-center text-md w-80"
+            />
+            <a
+              href="#"
+              class="rounded-full text-white bg-orange-600 py-2 px-6 text-lg hover:cursor-pointer hover:text-black hover:bg-orange-300 active:bg-orange-700 active:text-white text-center self-center"
+            >
+              Go
+            </a>
+          </div>
+          <h5 class="text-white text-md font-bold">
+            Copyright 2027 All rights reserved
+          </h5>
+        </div>
+      </div>
+    </footer>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
